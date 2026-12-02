@@ -4,6 +4,9 @@ on:
   push:
     paths:
       - '.github/workflows/update.yml'
+      - '**.py'
+      - 'feeds.json'
+      - 'catalogo.csv'
   schedule:
     - cron: "17 * * * *"
 permissions:

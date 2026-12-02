@@ -1,8 +1,13 @@
-# Dan Source v0.2
+# Dan Source v0.3
 
 Gerador Hydra e atualizador de catálogos JSON com distribuição autorizada.
-Nesta versão, nenhum feed externo está habilitado. Não há integração ativa
-com EroTorrent nem F95Zone; é necessário confirmar permissão e formato do feed.
+Nesta versão, o coletor oficial de 0 A.D. (Windows x64) está habilitado.
+Ele consulta as páginas oficiais, lê apenas o pequeno arquivo .torrent e gera
+o magnet sem baixar o instalador. O projeto incentiva distribuição por BitTorrent:
+https://play0ad.com/download/bittorrent-faq/
+A opção official_0ad em feeds.json habilita ou desabilita esse coletor.
+Não há integração ativa com EroTorrent nem F95Zone; é necessário confirmar
+a permissão de distribuição e o formato de um catálogo autorizado.
 
 ## Local (Windows)
 Abra iniciar.bat ou execute `py -3 main.py`. Na opção 1, aceite um magnet,
@@ -45,7 +50,7 @@ mesma opção de download, não espelhos alternativos.
   cookies, URLs privadas, .torrent privados ou conteúdo sem autorização.
 - Coloque os arquivos na raiz do repositório, mantendo a estrutura e o caminho
   .github/workflows/update.yml.
-- O workflow roda no envio inicial ou alteração do arquivo de workflow, tem execução manual e execução agendada às 17 de cada hora UTC.
+- O workflow roda no envio inicial ou alteração dos scripts, configuração ou workflow; tem execução manual e agendamento às 17 de cada hora UTC.
   Pode atrasar e o GitHub pode desativar o agendamento por inatividade.
 - A publicação é um commit automático de source.json, somente quando mudar.
   O workflow exige permissão contents: write. A política do repositório pode
