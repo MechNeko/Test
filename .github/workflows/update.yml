@@ -1,0 +1,41 @@
+name: Atualizar Hydra Source
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/update.yml'
+  schedule:
+    - cron: "17 * * * *"
+permissions:
+  contents: write
+concurrency:
+  group: hydra-source-updates
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Executar testes
+        run: python -m unittest discover -s tests -v
+      - name: Atualizar catálogo
+        run: python sync.py
+      - name: Publicar JSON somente se houver alteração
+        run: |
+          if [ ! -f source.json ]; then
+            echo "Sem source para publicar."
+            exit 0
+          fi
+          git add -- source.json
+          if git diff --cached --quiet; then
+            echo "Nenhuma alteração."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Atualizar catálogo Hydra"
+          git push
