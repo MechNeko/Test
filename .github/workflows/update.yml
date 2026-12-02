@@ -26,6 +26,8 @@ jobs:
       - name: Executar testes
         run: python -m unittest discover -s tests -v
       - name: Atualizar catálogo
+        env:
+          DAN_SOURCE_GITHUB_TOKEN: ${{ github.token }}
         run: python sync.py
       - name: Publicar JSON somente se houver alteração
         run: |

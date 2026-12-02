@@ -42,6 +42,20 @@ class TestSync(unittest.TestCase):
         self.config.write_text(json.dumps({"feeds":[self.feed]}))
         with self.assertRaises(ValueError):
             synchronize(self.config,self.catalog,self.output,fetch=lambda f:self.fail("Feed sem autorização foi consultado"))
+    def test_official_failure_preserves_and_allows_other_updates(self):
+        self.config.write_text(json.dumps({"name":"Teste","feeds":[],"official_wz2100":True,"foss_games":["teeworlds"]}))
+        entry={"title":"Warzone 2100","fileSize":"10 MB","uploadDate":"2026-01-01T00:00:00.000Z",
+               "uris":["magnet:?xt=urn:btih:"+"a"*40]}
+        self.output.write_text(json.dumps({"name":"Teste","downloads":[entry]}))
+        def unavailable():
+            raise OSError("rate limit")
+        new={"title":"Teeworlds","fileSize":"10 MB","uploadDate":"2020-04-19",
+             "uris":"magnet:?xt=urn:btih:"+"b"*40,"authorized":"sim","permission_ref":"https://github.com/teeworlds/teeworlds"}
+        self.assertTrue(synchronize(self.config,self.catalog,self.output,fetch_wz2100=unavailable,
+                                    fetch_foss=lambda *_:[("Teeworlds",new)]))
+        entries=json.loads(self.output.read_text())["downloads"]
+        self.assertEqual(entries[0],entry)
+        self.assertEqual(entries[1]["title"],"Teeworlds")
     def test_foss_game_integration(self):
         self.config.write_text(json.dumps({"name":"Teste","feeds":[],"foss_games":["teeworlds"]}))
         row={"title":"Teeworlds","fileSize":"10 MB","uploadDate":"2020-04-19",

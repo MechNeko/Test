@@ -1,4 +1,4 @@
-"""Atualização de catálogos JSON autorizados; sem scraping, sem credenciais."""
+"""Atualização de catálogos autorizados; credencial temporária apenas para API oficial."""
 import argparse
 import json
 from pathlib import Path
@@ -46,15 +46,27 @@ def manifest_rows(data, feed):
                      "authorized":"sim","permission_ref":feed["permission_ref"]})
     return rows
 
+def official_or_previous(title, permission_ref, fetcher, previous):
+    try:
+        return fetcher()
+    except Exception as exc:
+        prior = next((d for d in previous if d.get("title") == title), None)
+        if prior is None:
+            raise
+        print(f"::warning::{title}: atualização adiada: {exc}")
+        return {**prior, "uris":"|".join(prior["uris"]), "authorized":"sim", "permission_ref":permission_ref}
+
 def synchronize(config_path, catalog_path, output_path, dry_run=False, fetch=fetch_manifest, fetch_0ad=official_row, fetch_wz2100=warzone_row, fetch_foss=collect_games):
     config=json.loads(config_path.read_text(encoding="utf-8"))
     rows=load_rows(catalog_path)
+    previous = []
+    if output_path.exists() and (config.get("official_0ad") is True or config.get("official_wz2100") is True or config.get("foss_games")):
+        previous = json.loads(output_path.read_text(encoding="utf-8"))["downloads"]
     if config.get('official_0ad') is True:
-        rows.append(('origem oficial 0 A.D.',fetch_0ad()))
+        rows.append(('origem oficial 0 A.D.',official_or_previous("0 A.D.","https://play0ad.com/download/bittorrent-faq/",fetch_0ad,previous)))
     if config.get('official_wz2100') is True:
-        rows.append(('origem oficial Warzone 2100',fetch_wz2100()))
+        rows.append(('origem oficial Warzone 2100',official_or_previous("Warzone 2100","https://wz2100.net/",fetch_wz2100,previous)))
     if config.get("foss_games"):
-        previous = json.loads(output_path.read_text(encoding="utf-8"))["downloads"] if output_path.exists() else []
         rows.extend(fetch_foss(config["foss_games"], previous))
     for feed in config["feeds"]:
         if feed.get("enabled") is not True:

@@ -1,4 +1,4 @@
-# Dan Source v0.5
+# Dan Source v0.5.1
 
 Gerador Hydra e atualizador de catálogos JSON com distribuição autorizada.
 Nesta versão, o coletor oficial de 0 A.D. (Windows x64) está habilitado.
@@ -70,6 +70,10 @@ mesma opção de download, não espelhos alternativos.
   .github/workflows/update.yml.
 - O workflow roda no envio inicial ou alteração dos scripts, configuração ou workflow; tem execução manual e agendamento às 17 de cada hora UTC.
   Pode atrasar e o GitHub pode desativar o agendamento por inatividade.
+- A API de releases do GitHub usa o token temporário do próprio workflow,
+  exclusivamente em api.github.com, sem encaminhá-lo em redirecionamentos.
+  Uma origem oficial indisponível conserva seu registro publicado enquanto
+  as demais fontes continuam a ser atualizadas.
 - A publicação é um commit automático de source.json, somente quando mudar.
   O workflow exige permissão contents: write. A política do repositório pode
   impedir esse commit.

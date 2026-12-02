@@ -1,5 +1,6 @@
 """Coletor exclusivo da distribuição oficial de 0 A.D. para Windows x64."""
 import re
+import os
 from datetime import datetime
 from html.parser import HTMLParser
 from urllib.parse import urljoin, urlsplit
@@ -23,10 +24,22 @@ class RestrictedRedirect(HTTPRedirectHandler):
             raise ValueError("Redirecionamento fora da origem oficial.")
         return super().redirect_request(req,fp,code,msg,headers,newurl)
 
+def official_request(url, host):
+    if not allowed(url,host):
+        raise ValueError("URL fora da origem oficial.")
+    req=Request(url,headers={"User-Agent":"DanSource/0.5.1 (catalog of official free software)"})
+    if host == "api.github.com":
+        req.add_header("Accept","application/vnd.github+json")
+        token=os.environ.get("DAN_SOURCE_GITHUB_TOKEN")
+        if token:
+            # Não encaminhar credenciais em redirecionamentos.
+            req.add_unredirected_header("Authorization","Bearer "+token)
+    return req
+
 def fetch(url, host, limit):
     if not allowed(url,host):
         raise ValueError("URL fora da origem oficial.")
-    req=Request(url,headers={"User-Agent":"DanSource/0.3 (catalog of official free software)"})
+    req=official_request(url,host)
     with build_opener(RestrictedRedirect(host)).open(req,timeout=30) as resp:
         content=resp.read(limit+1)
     if len(content)>limit:
