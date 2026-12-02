@@ -2,8 +2,53 @@
   "origin": "https://fosstorrents.com/feed/game.xml",
   "candidates": [
     {
+      "key": "2d-shooter",
+      "reference": "https://fosstorrents.com/games/2d-shooter/",
+      "status": "pending_review"
+    },
+    {
+      "key": "bzflag",
+      "reference": "https://fosstorrents.com/games/bzflag/",
+      "status": "pending_review"
+    },
+    {
       "key": "destination-sol",
       "reference": "https://fosstorrents.com/games/destination-sol/",
+      "status": "pending_review"
+    },
+    {
+      "key": "flight-gear",
+      "reference": "https://fosstorrents.com/games/flight-gear/",
+      "status": "pending_review"
+    },
+    {
+      "key": "fps",
+      "reference": "https://fosstorrents.com/games/fps/",
+      "status": "pending_review"
+    },
+    {
+      "key": "freeciv",
+      "reference": "https://fosstorrents.com/games/freeciv/",
+      "status": "pending_review"
+    },
+    {
+      "key": "game-engine",
+      "reference": "https://fosstorrents.com/games/game-engine/",
+      "status": "pending_review"
+    },
+    {
+      "key": "gdevelop",
+      "reference": "https://fosstorrents.com/games/gdevelop/",
+      "status": "pending_review"
+    },
+    {
+      "key": "godot-engine",
+      "reference": "https://fosstorrents.com/games/godot-engine/",
+      "status": "pending_review"
+    },
+    {
+      "key": "openrct2",
+      "reference": "https://fosstorrents.com/games/openrct2/",
       "status": "pending_review"
     },
     {
@@ -12,8 +57,68 @@
       "status": "pending_review"
     },
     {
+      "key": "phaser",
+      "reference": "https://fosstorrents.com/games/phaser/",
+      "status": "pending_review"
+    },
+    {
       "key": "pioneer",
       "reference": "https://fosstorrents.com/games/pioneer/",
+      "status": "pending_review"
+    },
+    {
+      "key": "platformer",
+      "reference": "https://fosstorrents.com/games/platformer/",
+      "status": "pending_review"
+    },
+    {
+      "key": "racing",
+      "reference": "https://fosstorrents.com/games/racing/",
+      "status": "pending_review"
+    },
+    {
+      "key": "rpg",
+      "reference": "https://fosstorrents.com/games/rpg/",
+      "status": "pending_review"
+    },
+    {
+      "key": "rts",
+      "reference": "https://fosstorrents.com/games/rts/",
+      "status": "pending_review"
+    },
+    {
+      "key": "sandbox",
+      "reference": "https://fosstorrents.com/games/sandbox/",
+      "status": "pending_review"
+    },
+    {
+      "key": "simulation",
+      "reference": "https://fosstorrents.com/games/simulation/",
+      "status": "pending_review"
+    },
+    {
+      "key": "simutrans",
+      "reference": "https://fosstorrents.com/games/simutrans/",
+      "status": "pending_review"
+    },
+    {
+      "key": "stigma",
+      "reference": "https://fosstorrents.com/games/stigma/",
+      "status": "pending_review"
+    },
+    {
+      "key": "supertuxkart",
+      "reference": "https://fosstorrents.com/games/supertuxkart/",
+      "status": "pending_review"
+    },
+    {
+      "key": "turn-based",
+      "reference": "https://fosstorrents.com/games/turn-based/",
+      "status": "pending_review"
+    },
+    {
+      "key": "unvanquished",
+      "reference": "https://fosstorrents.com/games/unvanquished/",
       "status": "pending_review"
     },
     {
