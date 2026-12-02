@@ -1,1 +1,6 @@
-{"name":"Dan Source","official_0ad":true,"feeds":[]}
+{
+  "name": "Dan Source",
+  "official_0ad": true,
+  "feeds": [],
+  "official_wz2100": true
+}

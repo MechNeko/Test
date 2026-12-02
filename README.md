@@ -1,4 +1,4 @@
-# Dan Source v0.3
+# Dan Source v0.4
 
 Gerador Hydra e atualizador de catálogos JSON com distribuição autorizada.
 Nesta versão, o coletor oficial de 0 A.D. (Windows x64) está habilitado.
@@ -6,6 +6,11 @@ Ele consulta as páginas oficiais, lê apenas o pequeno arquivo .torrent e gera
 o magnet sem baixar o instalador. O projeto incentiva distribuição por BitTorrent:
 https://play0ad.com/download/bittorrent-faq/
 A opção official_0ad em feeds.json habilita ou desabilita esse coletor.
+A opção official_wz2100 habilita o coletor de Warzone 2100, presente na Steam
+(AppID 1241950). O coletor usa o torrent oficial do instalador Windows em
+https://wz2100.net/ e confere o nome e o tamanho contra a release oficial
+no GitHub. Ambos os jogos são de código aberto; somente os metadados dos
+torrents são lidos.
 Não há integração ativa com EroTorrent nem F95Zone; é necessário confirmar
 a permissão de distribuição e o formato de um catálogo autorizado.
 

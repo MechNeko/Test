@@ -6,6 +6,7 @@ from urllib.request import Request, urlopen
 from urllib.parse import urlsplit
 from main import build, load_rows, CSV_PATH, OUT_PATH
 from official_0ad import official_row
+from official_wz2100 import warzone_row
 
 ROOT = Path(__file__).resolve().parent
 MAX_BYTES = 8 * 1024 * 1024
@@ -44,11 +45,13 @@ def manifest_rows(data, feed):
                      "authorized":"sim","permission_ref":feed["permission_ref"]})
     return rows
 
-def synchronize(config_path, catalog_path, output_path, dry_run=False, fetch=fetch_manifest, fetch_0ad=official_row):
+def synchronize(config_path, catalog_path, output_path, dry_run=False, fetch=fetch_manifest, fetch_0ad=official_row, fetch_wz2100=warzone_row):
     config=json.loads(config_path.read_text(encoding="utf-8"))
     rows=load_rows(catalog_path)
     if config.get('official_0ad') is True:
         rows.append(('origem oficial 0 A.D.',fetch_0ad()))
+    if config.get('official_wz2100') is True:
+        rows.append(('origem oficial Warzone 2100',fetch_wz2100()))
     for feed in config["feeds"]:
         if feed.get("enabled") is not True:
             continue

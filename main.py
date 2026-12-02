@@ -1,4 +1,4 @@
-"""Hydra Source v0.3 — catálogo local, sem dependências externas."""
+"""Hydra Source v0.4 — catálogo local, sem dependências externas."""
 import argparse
 import csv
 import json
@@ -103,7 +103,7 @@ def list_records(path=CSV_PATH):
 def menu(path=CSV_PATH, output=OUT_PATH, name=SOURCE_NAME):
     initialize(path)
     while True:
-        print("\n=== DAN SOURCE v0.3 ===\n1. Adicionar jogo\n2. Listar jogos\n3. Validar catálogo\n4. Gerar source.json\n0. Sair")
+        print("\n=== DAN SOURCE v0.4 ===\n1. Adicionar jogo\n2. Listar jogos\n3. Validar catálogo\n4. Gerar source.json\n0. Sair")
         try:
             choice = input("Escolha: ").strip()
             if choice == "0":
