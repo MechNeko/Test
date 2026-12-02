@@ -1,4 +1,4 @@
-# Dan Source v0.6
+# Dan Source v0.7
 
 Gerador Hydra e atualizador de catálogos JSON com distribuição autorizada.
 Nesta versão, o coletor oficial de 0 A.D. (Windows x64) está habilitado.
@@ -107,3 +107,44 @@ mesma opção de download, não espelhos alternativos.
 `py -3 -m unittest discover -s tests -v`
 Os testes usam dados fictícios, não realizam downloads nem acessam serviços.
 Se um feed falhar ou retornar registros inválidos, o script preserva o JSON anterior.
+
+## Integração itch.io (v0.7)
+
+A descoberta usa os RSS oficiais de jogos gratuitos para Windows, incluindo
+o filtro de código aberto (https://itch.io/docs/api/overview#rss-feeds).
+A seção `itch_io` de `candidates.json` lista os títulos e páginas públicas,
+um eventual AppID explicitamente vinculado pelo criador e os tipos de
+hospedagem compatíveis detectados na descrição (não nos comentários).
+As consultas têm limite para evitar excesso de requisições. A fila não
+é um catálogo de downloads e não significa que o jogo é gratuito, completo,
+autorizado ou que existe no catálogo remoto do Hydra.
+
+Por padrão, a descoberta é habilitada. A publicação automática de novos
+espelhos itch.io exige uma configuração inicial em `itch_mirrors`:
+confirme autoria, autorização do arquivo completo, identidade na Steam,
+e o padrão do arquivo Windows. Somente espelhos individuais do PixelDrain
+na descrição da página aprovada podem ser publicados automaticamente nesta
+versão; data, tamanho e nome são lidos da API pública do host. Não são
+utilizados links de comentários, chaves de download, pagamentos ou cookies.
+Consulte https://pixeldrain.com/api. Outras hospedagens são só detectadas
+na fila; o sistema de feeds autorizados anterior continua disponível.
+
+Exemplo fictício (desabilitado):
+```json
+{
+  "approved": false,
+  "page": "https://example.itch.io/example-game",
+  "title": "Example Game",
+  "steam_appid": 123456,
+  "filename_template": "ExampleGame-{version}-win64.zip",
+  "permission_ref": "https://example.com/license"
+}
+```
+A opção `approved: true` é uma revisão humana da autorização e do padrão
+do pacote público, não uma comprovação automática. Um projeto conhecido
+como 0 A.D. já possui seu coletor oficial; não precisa duplicá-lo aqui.
+Battle for Wesnoth e Mindustry também são sementes de descoberta, mas seus
+links próprios não são importados sem um espelho válido. A fila não altera
+os cinco jogos anteriormente publicados. O agendamento existente continua
+a atualizar a source de hora em hora sem precisar reimportar no Hydra,
+quando o próprio Hydra sincronizar a URL.

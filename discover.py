@@ -6,6 +6,7 @@ from pathlib import Path
 from urllib.parse import urlsplit, urljoin
 from xml.etree import ElementTree as ET
 from official_0ad import Document, fetch
+from itch_io import discover_itch
 
 ROOT = Path(__file__).resolve().parent
 BASE = "https://fosstorrents.com"
@@ -75,6 +76,7 @@ def discover(config, output_path, get=fetch):
         print(f"::warning::Índice de jogos indisponível: {exc}")
     if not keys:
         raise ValueError("Nenhum projeto identificado; fila anterior preservada.")
+    old = {}
     if output_path.exists():
         old = json.loads(output_path.read_text(encoding="utf-8"))
         keys.update(k for item in old["candidates"] if (k := game_key(item["reference"])))
@@ -86,6 +88,8 @@ def discover(config, output_path, get=fetch):
     report = {"origin":RSS,"candidates":[
         {"key": k, "reference": f"{BASE}/games/{k}/", "status": "pending_review"}
         for k in sorted(keys)]}
+    if "itch_io" in old:
+        report["itch_io"] = old["itch_io"]
     content = json.dumps(report, indent=2, ensure_ascii=False) + "\n"
     if output_path.exists() and output_path.read_text(encoding="utf-8") == content:
         print(f"Fila de descoberta sem mudanças: {len(keys)} candidatos.")
@@ -102,8 +106,25 @@ if __name__ == "__main__":
     p.add_argument("--config",type=Path,default=ROOT/"feeds.json")
     p.add_argument("--output",type=Path,default=ROOT/"candidates.json")
     a=p.parse_args()
+    config = json.loads(a.config.read_text(encoding="utf-8"))
+    failed = False
     try:
-        discover(json.loads(a.config.read_text(encoding="utf-8")),a.output)
+        discover(config,a.output)
     except Exception as exc:
-        print(f"Falha de descoberta: {exc}")
+        print(f"Falha de descoberta FOSS: {exc}")
+        failed = True
+    if config.get("itch_discovery_enabled") is True:
+        try:
+            report = json.loads(a.output.read_text(encoding="utf-8")) if a.output.exists() else {"origin":RSS,"candidates":[]}
+            report["itch_io"] = discover_itch(report.get("itch_io",{}))
+            content = json.dumps(report,indent=2,ensure_ascii=False)+"\n"
+            if not a.output.exists() or a.output.read_text(encoding="utf-8") != content:
+                a.output.parent.mkdir(parents=True, exist_ok=True)
+                tmp = a.output.with_name(a.output.name+".tmp")
+                tmp.write_text(content,encoding="utf-8")
+                tmp.replace(a.output)
+        except Exception as exc:
+            print(f"Falha de descoberta itch.io: {exc}")
+            failed = True
+    if failed:
         raise SystemExit(1)

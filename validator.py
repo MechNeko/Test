@@ -6,7 +6,8 @@ from urllib.parse import parse_qs, urlsplit
 HOSTS = {
     "gofile.io", "pixeldrain.com", "www.mediafire.com",
     "fuckingfast.co", "www.rootz.so", "archive.org",
-    "datanodes.to", "vikingfile.com", "1fichier.com"
+    "datanodes.to", "vikingfile.com", "vik1ngfile.site", "1fichier.com",
+    "fuckingfast.net", "filekeeper.net", "mediafire.com"
 }
 SIZE_PATTERN = re.compile(r"^\d+(?:[.,]\d+)?\s*(?:B|KB|MB|GB|TB|KiB|MiB|GiB|TiB)$", re.I)
 HASH_PATTERN = re.compile(r"(?:[0-9a-fA-F]{40}|[A-Z2-7a-z2-7]{32})\Z")
@@ -20,7 +21,7 @@ def validate_uri(uri):
             if any(x.startswith("urn:btih:") and HASH_PATTERN.fullmatch(x[9:]) for x in values):
                 return uri
             raise ValueError("Magnet sem infohash BTIH válido.")
-        if parts.scheme != "https" or parts.hostname not in HOSTS or parts.username or parts.password:
+        if parts.scheme != "https" or parts.hostname not in HOSTS or parts.username or parts.password or parts.port not in (None, 443):
             raise ValueError("Hospedagem ou protocolo não compatível.")
         if not parts.path or parts.path == "/":
             raise ValueError("Informe o endereço de um arquivo, não a página inicial.")
