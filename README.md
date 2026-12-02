@@ -1,0 +1,60 @@
+# Dan Source v0.2
+
+Gerador Hydra e atualizador de catálogos JSON com distribuição autorizada.
+Nesta versão, nenhum feed externo está habilitado. Não há integração ativa
+com EroTorrent nem F95Zone; é necessário confirmar permissão e formato do feed.
+
+## Local (Windows)
+Abra iniciar.bat ou execute `py -3 main.py`. Na opção 1, aceite um magnet,
+um link de hospedagem compatível ou o caminho de um .torrent local autorizado.
+Não é necessário iniciar o download do jogo. Torrents privados são rejeitados.
+O menu permite exportar o catálogo manual; para combinar o catálogo com feeds,
+rode `py -3 sync.py` na pasta. O comando `py -3 sync.py --dry-run` não
+altera o arquivo source.json.
+
+## Configuração de feeds
+Edite feeds.json somente com feeds públicos cuja coleta e redistribuição são
+autorizadas. Exemplo ilustrativo de configuração (URL fictícia, desabilitada):
+
+```json
+{
+  "name": "Dan Source",
+  "feeds": [
+    {
+      "name": "Catálogo autorizado",
+      "url": "https://example.com/catalogo.json",
+      "enabled": false,
+      "authorized": false,
+      "permission_ref": ""
+    }
+  ]
+}
+```
+
+O feed precisa fornecer o mesmo objeto JSON de uma source Hydra
+(uma lista downloads com title, fileSize, uris, uploadDate).
+O script não extrai torrents de sites, contorna login ou copia dados protegidos.
+A autorização é declarada na configuração; não é uma verificação independente.
+Os links são validados quanto ao formato, não à segurança, disponibilidade
+ou correspondência de títulos no Hydra. O campo uris deve conter apenas links
+compatíveis; o agrupamento de links em uma entrada representa partes da
+mesma opção de download, não espelhos alternativos.
+
+## GitHub
+- Revise todo o conteúdo antes de tornar público. Não inclua senhas, tokens,
+  cookies, URLs privadas, .torrent privados ou conteúdo sem autorização.
+- Coloque os arquivos na raiz do repositório, mantendo a estrutura e o caminho
+  .github/workflows/update.yml.
+- O workflow roda no envio inicial ou alteração do arquivo de workflow, tem execução manual e execução agendada às 17 de cada hora UTC.
+  Pode atrasar e o GitHub pode desativar o agendamento por inatividade.
+- A publicação é um commit automático de source.json, somente quando mudar.
+  O workflow exige permissão contents: write. A política do repositório pode
+  impedir esse commit.
+- Depois de gerar um JSON não vazio, copie o endereço Raw do source.json
+  e importe no Hydra. O repositório público permite que qualquer pessoa veja
+  os arquivos enviados, inclusive títulos e links contidos no JSON.
+
+## Teste
+`py -3 -m unittest discover -s tests -v`
+Os testes usam dados fictícios, não realizam downloads nem acessam serviços.
+Se um feed falhar ou retornar registros inválidos, o script preserva o JSON anterior.
