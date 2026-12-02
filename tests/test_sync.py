@@ -42,6 +42,15 @@ class TestSync(unittest.TestCase):
         self.config.write_text(json.dumps({"feeds":[self.feed]}))
         with self.assertRaises(ValueError):
             synchronize(self.config,self.catalog,self.output,fetch=lambda f:self.fail("Feed sem autorização foi consultado"))
+    def test_foss_game_integration(self):
+        self.config.write_text(json.dumps({"name":"Teste","feeds":[],"foss_games":["teeworlds"]}))
+        row={"title":"Teeworlds","fileSize":"10 MB","uploadDate":"2020-04-19",
+             "uris":"magnet:?xt=urn:btih:"+"b"*40,"authorized":"sim","permission_ref":"https://github.com/teeworlds/teeworlds"}
+        def collect(keys, previous):
+            self.assertEqual(keys,["teeworlds"])
+            return [("Teeworlds",row)]
+        self.assertTrue(synchronize(self.config,self.catalog,self.output,fetch_foss=collect))
+        self.assertEqual(json.loads(self.output.read_text())["downloads"][0]["title"],"Teeworlds")
     def test_torrent(self):
         info=b"d6:lengthi100e4:name4:Test6:pieces20:abcdefghijklmnopqrste"
         data=b"d4:info"+info+b"e"

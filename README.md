@@ -1,4 +1,4 @@
-# Dan Source v0.4
+# Dan Source v0.5
 
 Gerador Hydra e atualizador de catálogos JSON com distribuição autorizada.
 Nesta versão, o coletor oficial de 0 A.D. (Windows x64) está habilitado.
@@ -11,6 +11,19 @@ A opção official_wz2100 habilita o coletor de Warzone 2100, presente na Steam
 https://wz2100.net/ e confere o nome e o tamanho contra a release oficial
 no GitHub. Ambos os jogos são de código aberto; somente os metadados dos
 torrents são lidos.
+A lista `foss_games` habilita Teeworlds, Endless Sky e SuperTux, todos presentes
+na Steam. O coletor consulta a release estável do repositório oficial e obtém
+o .torrent correspondente de FOSS Torrents. Antes de aceitar um novo magnet,
+confere todos os hashes SHA-1 das peças contra o arquivo oficial recebido
+por HTTPS e o SHA-256 fornecido pela release, quando disponível. Não salva
+nem executa o binário; uma release já verificada não exige repetir o download.
+Se um novo torrent não estiver disponível ou falhar na verificação, mantém o
+registro anterior e tenta novamente no próximo ciclo. Referências:
+https://github.com/teeworlds/teeworlds
+https://github.com/endless-sky/endless-sky
+https://github.com/SuperTux/supertux
+https://fosstorrents.com/games/
+
 Não há integração ativa com EroTorrent nem F95Zone; é necessário confirmar
 a permissão de distribuição e o formato de um catálogo autorizado.
 

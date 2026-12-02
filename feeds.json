@@ -2,5 +2,10 @@
   "name": "Dan Source",
   "official_0ad": true,
   "feeds": [],
-  "official_wz2100": true
+  "official_wz2100": true,
+  "foss_games": [
+    "teeworlds",
+    "endless-sky",
+    "supertux"
+  ]
 }
