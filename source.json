@@ -2,6 +2,14 @@
   "name": "Dan Source",
   "downloads": [
     {
+      "title": "Warzone 2100",
+      "fileSize": "389.46 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:a5d75ce04a172a8ace6491b0b4740a6d0482652f&dn=warzone2100_4.7.0_win_installer.exe&tr=http:%2F%2Ftracker.opentrackr.org:1337%2Fannounce"
+      ],
+      "uploadDate": "2026-04-07T15:47:54.000Z"
+    },
+    {
       "title": "0 A.D.",
       "fileSize": "1.617 GB",
       "uris": [

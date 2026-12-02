@@ -1,5 +1,6 @@
 """Coletor do instalador Windows oficial de Warzone 2100 (software livre)."""
 import json
+import re
 from urllib.parse import urljoin, urlsplit
 from official_0ad import Document, allowed, fetch
 from torrent import LIMIT, decode, magnet_from_bytes
@@ -20,6 +21,8 @@ def torrent_link(html):
 def warzone_row(get=fetch):
     release=json.loads(get(RELEASES,"api.github.com",2*1024*1024))
     version=release["tag_name"]
+    if not re.fullmatch(r"[0-9]+(?:\.[0-9]+)+",version):
+        raise ValueError("Tag de versão não reconhecida.")
     if release.get("draft") or release.get("prerelease"):
         raise ValueError("A versão consultada não é estável.")
     assets=[a for a in release["assets"] if a.get("name")==INSTALLER]
@@ -32,8 +35,14 @@ def warzone_row(get=fetch):
     size=info.get(b"length")
     name=info.get(b"name.utf-8",info.get(b"name"))
     if (not isinstance(size,int) or size<=0 or size!=assets[0]["size"]
-        or name!=INSTALLER.encode()):
-        raise ValueError("Torrent e instalador publicado não correspondem.")
+        or name not in (INSTALLER.encode(), f"warzone2100_{version}_win_installer.exe".encode())):
+        raise ValueError(f"Torrent e instalador publicado não correspondem: nome={name!r}, tamanho={size!r}, tamanho oficial={assets[0]['size']}.")
+    webseeds=metadata.get(b"url-list",[])
+    if isinstance(webseeds,bytes):
+        webseeds=[webseeds]
+    expected_url=f"https://github.com/Warzone2100/warzone2100/releases/download/{version}/{INSTALLER}".encode()
+    if webseeds and expected_url not in webseeds:
+        raise ValueError("Webseed não corresponde à release oficial.")
     size_label=f"{size/1_000_000_000:.3f} GB" if size>=1_000_000_000 else f"{size/1_000_000:.2f} MB"
     return {"title":"Warzone 2100","version":version,"fileSize":size_label,
             "uploadDate":normalize_date(release["published_at"]),"uris":magnet_from_bytes(data),

@@ -9,8 +9,7 @@ from main import initialize
 SIZE=100_000_000
 HTML=f'<a href="{TORRENT_PATH}">Torrent</a>'.encode()
 URL=HOME.rstrip("/")+TORRENT_PATH
-def torrent(length=SIZE):
-    name=INSTALLER.encode()
+def torrent(length=SIZE, name=b'warzone2100_4.7.0_win_installer.exe'):
     info=b"d6:lengthi"+str(length).encode()+b"e4:name"+str(len(name)).encode()+b":"+name+b"6:pieces20:abcdefghijklmnopqrste"
     return b"d4:info"+info+b"e"
 def resources(size=SIZE):
@@ -28,6 +27,11 @@ class TestWarzone(unittest.TestCase):
         self.assertEqual(row["title"],"Warzone 2100")
         self.assertEqual(row["fileSize"],"100.00 MB")
         self.assertTrue(row["uris"].startswith("magnet:?xt=urn:btih:"))
+    def test_old_version_name_rejected(self):
+        data=resources()
+        data[URL]=torrent(name=b'warzone2100_4.6.0_win_installer.exe')
+        with self.assertRaises(ValueError):
+            warzone_row(lambda u,h,l:data[u])
     def test_mismatch(self):
         data=resources(SIZE+1)
         with self.assertRaises(ValueError):
