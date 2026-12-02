@@ -2,6 +2,22 @@
   "name": "Dan Source",
   "downloads": [
     {
+      "title": "SuperTux",
+      "fileSize": "313.71 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:395f2d43c33483468efb4bd420a56e32169bb939&dn=SuperTux-v0.7.0.1-win64.msi&tr=udp:%2F%2Ffosstorrents.com:6969%2Fannounce&tr=http:%2F%2Ffosstorrents.com:6969%2Fannounce&tr=udp:%2F%2Ftracker.opentrackr.org:1337%2Fannounce&tr=udp:%2F%2Ftracker.torrent.eu.org:451%2Fannounce&tr=udp:%2F%2Ftracker-udp.gbitt.info:80%2Fannounce&tr=udp:%2F%2Fopen.demonii.com:1337%2Fannounce&tr=udp:%2F%2Fopen.stealth.si:80%2Fannounce&tr=udp:%2F%2Fexodus.desync.com:6969%2Fannounce&tr=udp:%2F%2Ftracker.theoks.net:6969%2Fannounce&tr=udp:%2F%2Fopentracker.io:6969%2Fannounce"
+      ],
+      "uploadDate": "2026-11-22T05:23:49.000Z"
+    },
+    {
+      "title": "Endless Sky",
+      "fileSize": "370.97 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:3be5dbdbc1a89c7a4aea755d962da0ea7f9ba792&dn=EndlessSky-win64-v0.11.4.zip&tr=udp:%2F%2Ffosstorrents.com:6969%2Fannounce&tr=http:%2F%2Ffosstorrents.com:6969%2Fannounce&tr=udp:%2F%2Ftracker.opentrackr.org:1337%2Fannounce&tr=udp:%2F%2Ftracker.torrent.eu.org:451%2Fannounce&tr=udp:%2F%2Ftracker-udp.gbitt.info:80%2Fannounce&tr=udp:%2F%2Fopen.demonii.com:1337%2Fannounce&tr=udp:%2F%2Fopen.stealth.si:80%2Fannounce&tr=udp:%2F%2Fexodus.desync.com:6969%2Fannounce&tr=udp:%2F%2Ftracker.theoks.net:6969%2Fannounce&tr=udp:%2F%2Fopentracker.io:6969%2Fannounce"
+      ],
+      "uploadDate": "2026-10-31T18:13:21.000Z"
+    },
+    {
       "title": "Warzone 2100",
       "fileSize": "389.46 MB",
       "uris": [
@@ -16,6 +32,14 @@
         "magnet:?xt=urn:btih:2c00aacf3a67d99d2ac1f97e4a690521efcd0ecf&dn=0ad-0.28.0-win64.exe&tr=http:%2F%2Freleases.wildfiregames.com:2710%2Fannounce"
       ],
       "uploadDate": "2026-02-18T00:00:00.000Z"
+    },
+    {
+      "title": "Teeworlds",
+      "fileSize": "10.26 MB",
+      "uris": [
+        "magnet:?xt=urn:btih:9e8ccc5c99894b3ce0585a17f143777373c17428&dn=teeworlds-0.7.5-win64.zip&tr=udp:%2F%2Ffosstorrents.com:6969%2Fannounce&tr=http:%2F%2Ffosstorrents.com:6969%2Fannounce&tr=udp:%2F%2Ftracker.opentrackr.org:1337%2Fannounce&tr=udp:%2F%2Ftracker.torrent.eu.org:451%2Fannounce&tr=udp:%2F%2Ftracker-udp.gbitt.info:80%2Fannounce&tr=udp:%2F%2Fopen.demonii.com:1337%2Fannounce&tr=udp:%2F%2Fopen.stealth.si:80%2Fannounce&tr=udp:%2F%2Fexodus.desync.com:6969%2Fannounce&tr=udp:%2F%2Ftracker.theoks.net:6969%2Fannounce&tr=udp:%2F%2Fopentracker.io:6969%2Fannounce"
+      ],
+      "uploadDate": "2020-04-19T21:44:41.000Z"
     }
   ]
 }
