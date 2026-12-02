@@ -8,6 +8,7 @@ from main import build, load_rows, CSV_PATH, OUT_PATH
 from official_0ad import official_row
 from official_wz2100 import warzone_row
 from foss_games import collect_games
+from reviewed_games import collect_reviewed
 
 ROOT = Path(__file__).resolve().parent
 MAX_BYTES = 8 * 1024 * 1024
@@ -56,11 +57,11 @@ def official_or_previous(title, permission_ref, fetcher, previous):
         print(f"::warning::{title}: atualização adiada: {exc}")
         return {**prior, "uris":"|".join(prior["uris"]), "authorized":"sim", "permission_ref":permission_ref}
 
-def synchronize(config_path, catalog_path, output_path, dry_run=False, fetch=fetch_manifest, fetch_0ad=official_row, fetch_wz2100=warzone_row, fetch_foss=collect_games):
+def synchronize(config_path, catalog_path, output_path, dry_run=False, fetch=fetch_manifest, fetch_0ad=official_row, fetch_wz2100=warzone_row, fetch_foss=collect_games, fetch_reviewed=collect_reviewed):
     config=json.loads(config_path.read_text(encoding="utf-8"))
     rows=load_rows(catalog_path)
     previous = []
-    if output_path.exists() and (config.get("official_0ad") is True or config.get("official_wz2100") is True or config.get("foss_games")):
+    if output_path.exists() and (config.get("official_0ad") is True or config.get("official_wz2100") is True or config.get("foss_games") or config.get("reviewed_games")):
         previous = json.loads(output_path.read_text(encoding="utf-8"))["downloads"]
     if config.get('official_0ad') is True:
         rows.append(('origem oficial 0 A.D.',official_or_previous("0 A.D.","https://play0ad.com/download/bittorrent-faq/",fetch_0ad,previous)))
@@ -68,6 +69,8 @@ def synchronize(config_path, catalog_path, output_path, dry_run=False, fetch=fet
         rows.append(('origem oficial Warzone 2100',official_or_previous("Warzone 2100","https://wz2100.net/",fetch_wz2100,previous)))
     if config.get("foss_games"):
         rows.extend(fetch_foss(config["foss_games"], previous))
+    if config.get("reviewed_games"):
+        rows.extend(fetch_reviewed(config["reviewed_games"], previous))
     for feed in config["feeds"]:
         if feed.get("enabled") is not True:
             continue

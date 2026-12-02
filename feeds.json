@@ -7,5 +7,7 @@
     "teeworlds",
     "endless-sky",
     "supertux"
-  ]
+  ],
+  "discovery_enabled": true,
+  "reviewed_games": []
 }

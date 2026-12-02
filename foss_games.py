@@ -82,8 +82,8 @@ def old_row(entry, repo):
     return {**entry, "uris": "|".join(entry["uris"]), "authorized": "sim",
             "permission_ref": "https://github.com/" + repo}
 
-def collect_game(key, previous=None, get=fetch, get_torrent=fetch_torrent, asset_open=open_asset):
-    title, repo, template, _appid = GAMES[key]
+def collect_game(key, previous=None, get=fetch, get_torrent=fetch_torrent, asset_open=open_asset, games=GAMES):
+    title, repo, template, _appid = games[key]
     release = json.loads(get(f"https://api.github.com/repos/{repo}/releases/latest", "api.github.com", 2*1024*1024))
     tag = release["tag_name"]
     version = tag.removeprefix("v")

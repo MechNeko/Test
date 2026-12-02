@@ -29,6 +29,9 @@ jobs:
         env:
           DAN_SOURCE_GITHUB_TOKEN: ${{ github.token }}
         run: python sync.py
+      - name: Descobrir novos candidatos
+        continue-on-error: true
+        run: python discover.py
       - name: Publicar JSON somente se houver alteração
         run: |
           if [ ! -f source.json ]; then
@@ -36,6 +39,7 @@ jobs:
             exit 0
           fi
           git add -- source.json
+          if [ -f candidates.json ]; then git add -- candidates.json; fi
           if git diff --cached --quiet; then
             echo "Nenhuma alteração."
             exit 0

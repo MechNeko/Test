@@ -1,4 +1,4 @@
-# Dan Source v0.5.1
+# Dan Source v0.6
 
 Gerador Hydra e atualizador de catálogos JSON com distribuição autorizada.
 Nesta versão, o coletor oficial de 0 A.D. (Windows x64) está habilitado.
@@ -26,6 +26,28 @@ https://fosstorrents.com/games/
 
 Não há integração ativa com EroTorrent nem F95Zone; é necessário confirmar
 a permissão de distribuição e o formato de um catálogo autorizado.
+
+## Descoberta e aprovação (v0.6)
+
+- O workflow usa o RSS de jogos livres anunciado em https://fosstorrents.com/feed/
+  e o índice público de jogos, sem extrair links de download na etapa de descoberta.
+- `candidates.json` contém apenas referências a projetos para revisão. Sua presença
+  na fila não confirma licença, compatibilidade com Steam nem segurança.
+- A fila não alimenta `source.json`. Para incluir um jogo novo, revise a licença do
+  pacote inteiro (incluindo arte e áudio), confirme a identidade na Steam e encontre
+  a release Windows x64 em um repositório oficial GitHub.
+- Depois de revisar, adicione um registro à lista `reviewed_games` em `feeds.json`
+  com: `approved: true`, `key`, `title`, `official_repo` (owner/repo),
+  `steam_appid` (número), `asset_template` (nome exato do arquivo Windows x64,
+  com {version} no lugar da versão) e `permission_ref` (URL HTTPS do arquivo de
+  licença no repositório oficial). A configuração é uma aprovação humana;
+  o código não declara automaticamente que toda obra tem autorização.
+- Depois da aprovação inicial, as novas versões do jogo passam pelo mesmo
+  verificador integral de hashes usado nos três jogos livres anteriores.
+- Problemas no RSS não impedem a publicação dos jogos já validados.
+- O site F95Zone não é consultado automaticamente e não há coletor de EroTorrent
+  ativo. Um feed oficial de desenvolvedor autorizado pode ser incluído na lista
+  `feeds` já existente.
 
 ## Local (Windows)
 Abra iniciar.bat ou execute `py -3 main.py`. Na opção 1, aceite um magnet,

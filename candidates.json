@@ -1,0 +1,25 @@
+{
+  "origin": "https://fosstorrents.com/feed/game.xml",
+  "candidates": [
+    {
+      "key": "destination-sol",
+      "reference": "https://fosstorrents.com/games/destination-sol/",
+      "status": "pending_review"
+    },
+    {
+      "key": "openttd",
+      "reference": "https://fosstorrents.com/games/openttd/",
+      "status": "pending_review"
+    },
+    {
+      "key": "pioneer",
+      "reference": "https://fosstorrents.com/games/pioneer/",
+      "status": "pending_review"
+    },
+    {
+      "key": "wesnoth",
+      "reference": "https://fosstorrents.com/games/wesnoth/",
+      "status": "pending_review"
+    }
+  ]
+}
