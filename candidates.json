@@ -1185,6 +1185,11 @@
         "checked": "2026-12-13"
       },
       {
+        "title": "Curse of the Arrow [Free] [Platformer] [Windows] [macOS] [Linux]",
+        "reference": "https://egordorichev.itch.io/curse-of-the-arrow",
+        "status": "pending_scan"
+      },
+      {
         "title": "Diver Down [Free] [Platformer] [Windows] [macOS] [Linux]",
         "reference": "https://escada-games.itch.io/diver-down",
         "status": "pending_scan"
@@ -1217,7 +1222,8 @@
       {
         "title": "Genomeia [Free] [Simulation] [Windows] [Linux] [Android]",
         "reference": "https://genomeia-project.itch.io/genomeia",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-14"
       },
       {
         "title": "Santa? Satan! [Free] [Adventure] [Windows] [Linux]",
@@ -1255,7 +1261,10 @@
       {
         "title": "Pocket Bird - Portable Desktop Pet [Free] [Other] [Windows] [macOS] [Linux] [Android]",
         "reference": "https://idreesinc.itch.io/pocket-bird",
-        "status": "pending_scan"
+        "status": "steam_unconfirmed",
+        "steam_appids": [],
+        "mirror_hosts": [],
+        "checked": "2026-12-14"
       },
       {
         "title": "DELTARUNE Desktop Pet [Free] [Other] [Windows] [Linux]",
@@ -1310,7 +1319,8 @@
       {
         "title": "Open Saber [Free] [Rhythm] [Windows] [Linux] [Android]",
         "reference": "https://leandrodreamer.itch.io/open-saber",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-14"
       },
       {
         "title": "Gopher64 [Free] [Windows] [macOS] [Linux] [Android]",
@@ -1359,7 +1369,8 @@
       {
         "title": "Friday Night Funkin' [Free] [Rhythm] [Windows] [macOS] [Linux]",
         "reference": "https://ninja-muffin24.itch.io/funkin",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-14"
       },
       {
         "title": "UniMaker [Free] [Platformer] [Windows]",
@@ -1374,7 +1385,8 @@
       {
         "title": "OpenRA [Free] [Strategy] [Windows] [macOS] [Linux]",
         "reference": "https://openra.itch.io/openra",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-14"
       },
       {
         "title": "Hand-Me-Down [Free] [Adventure] [Windows]",
@@ -1388,6 +1400,11 @@
         "steam_appids": [],
         "mirror_hosts": [],
         "checked": "2026-12-02"
+      },
+      {
+        "title": "You TD 2 [Free] [Strategy] [Windows] [macOS] [Linux]",
+        "reference": "https://praytic.itch.io/youtd2",
+        "status": "pending_scan"
       },
       {
         "title": "RPG Reactor [Free] [Role Playing] [Windows] [macOS] [Linux]",
@@ -1407,12 +1424,14 @@
       {
         "title": "RetroArch [Free] [Other] [Windows] [Linux]",
         "reference": "https://retroarchofficial.itch.io/retroarch",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-14"
       },
       {
         "title": "ClanGen [Free] [Other] [Windows] [macOS] [Linux]",
         "reference": "https://sablesteel.itch.io/clan-gen-fan-edit",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-14"
       },
       {
         "title": "Push it to 11 [Free] [Puzzle] [Windows] [macOS]",
@@ -1432,7 +1451,8 @@
       {
         "title": "SuperTuxKart [Free] [Racing] [Windows] [macOS] [Linux] [Android]",
         "reference": "https://supertuxkart.itch.io/supertuxkart",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-14"
       },
       {
         "title": "Dr. Mario Mania [Free] [Puzzle] [Windows] [macOS] [Linux] [Android]",
@@ -1467,16 +1487,6 @@
       {
         "title": "YKnytt [Free] [Platformer] [Windows] [macOS] [Linux] [Android]",
         "reference": "https://youkaicountry.itch.io/yknytt",
-        "status": "pending_scan"
-      },
-      {
-        "title": "The Button Divine [Free] [Puzzle] [Windows] [Android]",
-        "reference": "https://zevidestudio.itch.io/the-button-divine",
-        "status": "pending_scan"
-      },
-      {
-        "title": "ziras filiras [Free] [Adventure] [Windows]",
-        "reference": "https://ziras-studio.itch.io/ziras-filiras",
         "status": "pending_scan"
       }
     ]
