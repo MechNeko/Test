@@ -144,7 +144,8 @@
       {
         "title": "Saltline [Free] [Shooter] [Windows] [macOS]",
         "reference": "https://0rph3us.itch.io/saltline",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-14"
       },
       {
         "title": "Honeytilt [Free] [Puzzle] [Windows] [macOS]",
@@ -155,32 +156,40 @@
       {
         "title": "Islebound [Free] [Survival] [Windows]",
         "reference": "https://170125621.itch.io/islebound",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-14"
       },
       {
         "title": "CubesApart 0.4 [Free] [Adventure] [Windows]",
         "reference": "https://23ww23-1.itch.io/cubesapart-04",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-14"
       },
       {
         "title": "Sunset Fishing [Free] [Simulation] [Windows]",
         "reference": "https://300647-star.itch.io/sunset-fishing",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-14"
       },
       {
         "title": "Arkanoidd - The Remake [Free] [Survival] [Windows]",
         "reference": "https://333mauro333.itch.io/arkanoidd-the-remake",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-14"
       },
       {
         "title": "Магистраль: От монтажа до эксплуатации! [Free] [Windows]",
         "reference": "https://3dpozhar.itch.io/magistral",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-14"
       },
       {
         "title": "Slopdemor [Free] [Windows]",
         "reference": "https://69seba666.itch.io/slopdemor",
-        "status": "pending_scan"
+        "status": "steam_unconfirmed",
+        "steam_appids": [],
+        "mirror_hosts": [],
+        "checked": "2026-12-14"
       },
       {
         "title": "Velocity Protocol Demo [Free] [Action] [Windows]",
@@ -193,7 +202,8 @@
       {
         "title": "Duck Dunkers [Free] [Shooter] [Windows] [macOS] [Linux]",
         "reference": "https://a30rn.itch.io/duck-dunkers",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-14"
       },
       {
         "title": "15 Seconds [Free] [Shooter] [Windows]",
@@ -458,7 +468,7 @@
         "status": "pending_scan"
       },
       {
-        "title": "Mindustry [Free] [Strategy] [Windows] [macOS] [Linux] [Android]",
+        "title": "Mindustry",
         "reference": "https://anuke.itch.io/mindustry",
         "status": "no_compatible_mirror",
         "steam_appids": [
@@ -1394,7 +1404,7 @@
         "status": "pending_scan"
       },
       {
-        "title": "0 A.D: Empires Ascendant [Free] [Strategy] [Windows] [macOS] [Linux]",
+        "title": "0 A.D.: Empires Ascendant",
         "reference": "https://play0ad.itch.io/0ad",
         "status": "steam_unconfirmed",
         "steam_appids": [],
@@ -1470,7 +1480,7 @@
         "status": "pending_scan"
       },
       {
-        "title": "Battle for Wesnoth [Free] [Strategy] [Windows] [macOS]",
+        "title": "Battle for Wesnoth",
         "reference": "https://wesnoth.itch.io/battle-for-wesnoth",
         "status": "no_compatible_mirror",
         "steam_appids": [
