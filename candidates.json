@@ -1197,7 +1197,10 @@
       {
         "title": "Tabletop Club [Free] [Simulation] [Windows] [macOS] [Linux]",
         "reference": "https://drwhut.itch.io/tabletop-club",
-        "status": "pending_scan"
+        "status": "steam_unconfirmed",
+        "steam_appids": [],
+        "mirror_hosts": [],
+        "checked": "2026-12-16"
       },
       {
         "title": "Curse of the Arrow [Free] [Platformer] [Windows] [macOS] [Linux]",
@@ -1222,7 +1225,10 @@
       {
         "title": "Gaia Maker [Free] [Simulation] [Windows] [Linux]",
         "reference": "https://garkimasera.itch.io/gaia-maker",
-        "status": "pending_scan"
+        "status": "steam_unconfirmed",
+        "steam_appids": [],
+        "mirror_hosts": [],
+        "checked": "2026-12-16"
       },
       {
         "title": "Genomeia [Free] [Simulation] [Windows] [Linux] [Android]",
@@ -1248,6 +1254,12 @@
       {
         "title": "ROTA: Bend Gravity [Free] [Puzzle] [Windows] [macOS] [Linux] [Android]",
         "reference": "https://harmonymonroe.itch.io/rota",
+        "status": "retry",
+        "checked": "2026-12-16"
+      },
+      {
+        "title": "Tiny Crate [Free] [Platformer] [Windows] [macOS] [Linux] [Android]",
+        "reference": "https://harmonymonroe.itch.io/tinycrate",
         "status": "pending_scan"
       },
       {
@@ -1266,7 +1278,8 @@
       {
         "title": "DELTARUNE Desktop Pet [Free] [Other] [Windows] [Linux]",
         "reference": "https://immortalbean.itch.io/dr-virtual-pet",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-16"
       },
       {
         "title": "Tinderbox Kingdom [Free] [Strategy] [Windows]",
@@ -1284,12 +1297,14 @@
       {
         "title": "Libre TrainSim - Free Train Simulator for everyone [Free] [Simulation] [Windows] [macOS] [Linux] [Android]",
         "reference": "https://jean28518.itch.io/libre-train-sim",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-16"
       },
       {
         "title": "Catburglar [Free] [Platformer] [Windows] [macOS] [Linux]",
         "reference": "https://johngabrieluk.itch.io/catburglar",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-16"
       },
       {
         "title": "The Generals: Dawn and Stone [Free] [Role Playing] [Windows]",
@@ -1374,12 +1389,20 @@
       {
         "title": "UniMaker [Free] [Platformer] [Windows]",
         "reference": "https://ninstars.itch.io/unimaker",
-        "status": "pending_scan"
+        "status": "steam_unconfirmed",
+        "steam_appids": [],
+        "mirror_hosts": [
+          "archive.org"
+        ],
+        "checked": "2026-12-16"
       },
       {
         "title": "OpenHV [Free] [Strategy] [Windows] [macOS] [Linux]",
         "reference": "https://openhv.itch.io/openhv",
-        "status": "pending_scan"
+        "status": "steam_unconfirmed",
+        "steam_appids": [],
+        "mirror_hosts": [],
+        "checked": "2026-12-16"
       },
       {
         "title": "OpenRA [Free] [Strategy] [Windows] [macOS] [Linux]",
@@ -1471,11 +1494,6 @@
         "steam_appids": [],
         "mirror_hosts": [],
         "checked": "2026-12-16"
-      },
-      {
-        "title": "Incompetent Detective [Free] [Visual Novel] [Windows]",
-        "reference": "https://vocabularyary.itch.io/incompetent-detective",
-        "status": "pending_scan"
       },
       {
         "title": "Battle for Wesnoth [Free] [Strategy] [Windows] [macOS]",
