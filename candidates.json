@@ -136,7 +136,8 @@
       {
         "title": "晶魂回响 [Free] [Action] [Windows]",
         "reference": "https://00036eee.itch.io/jinghunhuixiang",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-17"
       },
       {
         "title": "Tiroteum 1.0 [Free] [Fighting] [Windows] [macOS] [Linux]",
@@ -173,7 +174,10 @@
       {
         "title": "移祸 YIHUO — Pass the Curse [Free] [Adventure] [Windows]",
         "reference": "https://2719885689qqcom.itch.io/yihuo",
-        "status": "pending_scan"
+        "status": "steam_unconfirmed",
+        "steam_appids": [],
+        "mirror_hosts": [],
+        "checked": "2026-12-17"
       },
       {
         "title": "Sunset Fishing [Free] [Simulation] [Windows]",
@@ -196,7 +200,8 @@
       {
         "title": "Jolly Bird [Free] [Strategy] [Windows]",
         "reference": "https://4btu.itch.io/jolly-bird",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-17"
       },
       {
         "title": "Slopdemor [Free] [Windows]",
@@ -217,7 +222,8 @@
       {
         "title": "WanderDesk [Free] [Simulation] [Windows] [macOS]",
         "reference": "https://9thpreacher.itch.io/wanderdesk",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-17"
       },
       {
         "title": "Duck Dunkers [Free] [Shooter] [Windows] [macOS] [Linux]",
@@ -228,22 +234,28 @@
       {
         "title": "SecondHand (PC Playtest) [Free] [Simulation] [Windows]",
         "reference": "https://aaaaadin.itch.io/secondhand-pc",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-17"
       },
       {
         "title": "15 Seconds [Free] [Shooter] [Windows]",
         "reference": "https://aashgarg.itch.io/15-seconds",
-        "status": "pending_scan"
+        "status": "steam_unconfirmed",
+        "steam_appids": [],
+        "mirror_hosts": [],
+        "checked": "2026-12-17"
       },
       {
         "title": "SpaceShooter [Free] [Action] [Windows]",
         "reference": "https://abare-games.itch.io/spaceshooter",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-17"
       },
       {
         "title": "vessel runner [Free] [Windows]",
         "reference": "https://abdousas35.itch.io/vessel-runner",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-17"
       },
       {
         "title": "Viscera [Free] [Shooter] [Windows]",
@@ -528,7 +540,7 @@
         "status": "pending_scan"
       },
       {
-        "title": "Mindustry [Free] [Strategy] [Windows] [macOS] [Linux] [Android]",
+        "title": "Mindustry",
         "reference": "https://anuke.itch.io/mindustry",
         "status": "no_compatible_mirror",
         "steam_appids": [
@@ -1389,7 +1401,7 @@
         "status": "pending_scan"
       },
       {
-        "title": "0 A.D: Empires Ascendant [Free] [Strategy] [Windows] [macOS] [Linux]",
+        "title": "0 A.D.: Empires Ascendant",
         "reference": "https://play0ad.itch.io/0ad",
         "status": "steam_unconfirmed",
         "steam_appids": [],
@@ -1496,7 +1508,7 @@
         "status": "pending_scan"
       },
       {
-        "title": "Battle for Wesnoth [Free] [Strategy] [Windows] [macOS]",
+        "title": "Battle for Wesnoth",
         "reference": "https://wesnoth.itch.io/battle-for-wesnoth",
         "status": "no_compatible_mirror",
         "steam_appids": [
