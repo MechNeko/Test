@@ -171,6 +171,11 @@
         "checked": "2026-12-14"
       },
       {
+        "title": "移祸 YIHUO — Pass the Curse [Free] [Adventure] [Windows]",
+        "reference": "https://2719885689qqcom.itch.io/yihuo",
+        "status": "pending_scan"
+      },
+      {
         "title": "Sunset Fishing [Free] [Simulation] [Windows]",
         "reference": "https://300647-star.itch.io/sunset-fishing",
         "status": "retry",
@@ -189,6 +194,11 @@
         "checked": "2026-12-14"
       },
       {
+        "title": "Jolly Bird [Free] [Strategy] [Windows]",
+        "reference": "https://4btu.itch.io/jolly-bird",
+        "status": "pending_scan"
+      },
+      {
         "title": "Slopdemor [Free] [Windows]",
         "reference": "https://69seba666.itch.io/slopdemor",
         "status": "steam_unconfirmed",
@@ -203,6 +213,11 @@
         "steam_appids": [],
         "mirror_hosts": [],
         "checked": "2026-12-03"
+      },
+      {
+        "title": "WanderDesk [Free] [Simulation] [Windows] [macOS]",
+        "reference": "https://9thpreacher.itch.io/wanderdesk",
+        "status": "pending_scan"
       },
       {
         "title": "Duck Dunkers [Free] [Shooter] [Windows] [macOS] [Linux]",
@@ -238,6 +253,11 @@
       {
         "title": "Trilla [Free] [Action] [Windows] [Android]",
         "reference": "https://abodyty60.itch.io/trilla",
+        "status": "pending_scan"
+      },
+      {
+        "title": "Block Breaker — Dingoo A320 Remake [Free] [Action] [Windows]",
+        "reference": "https://absolve.itch.io/block-breaker-remake",
         "status": "pending_scan"
       },
       {
@@ -326,6 +346,11 @@
         "steam_appids": [],
         "mirror_hosts": [],
         "checked": "2026-12-08"
+      },
+      {
+        "title": "Munpa League Manager [Free] [Simulation] [Windows]",
+        "reference": "https://agnata1122-del.itch.io/munpa-league-manager",
+        "status": "pending_scan"
       },
       {
         "title": "EXPOSED [Free] [Other] [Windows]",
@@ -546,6 +571,11 @@
         "status": "pending_scan"
       },
       {
+        "title": "SHOOT IT UP! [Free] [Shooter] [Windows]",
+        "reference": "https://arthuritoo.itch.io/shoot-it-up",
+        "status": "pending_scan"
+      },
+      {
         "title": "COSMO spaceGame [Free] [Survival] [Windows]",
         "reference": "https://artjb.itch.io/cosmo-spacegame",
         "status": "pending_scan"
@@ -660,6 +690,12 @@
         "title": "Eldritch Awakening [Free] [Simulation] [Windows] [macOS] [Linux] [Android]",
         "reference": "https://banksie94.itch.io/eldritch-awakening",
         "status": "pending_scan"
+      },
+      {
+        "title": "keep The Lights On (demo) [Free] [Simulation] [Windows]",
+        "reference": "https://basementsoft.itch.io/keep-the-lights-on",
+        "status": "retry",
+        "checked": "2026-12-17"
       },
       {
         "title": "Echoes of The Old Forest [Free] [Adventure] [Windows]",
@@ -1042,6 +1078,17 @@
         "status": "pending_scan"
       },
       {
+        "title": "熄灯之后 · Lights Out — B1 夜班试玩版 [Free] [Puzzle] [Windows]",
+        "reference": "https://champloooo.itch.io/lights-out-b1",
+        "status": "pending_scan"
+      },
+      {
+        "title": "夜猫牌局 · Midnight Deck [Free] [Windows]",
+        "reference": "https://champloooo.itch.io/midnight-deck",
+        "status": "retry",
+        "checked": "2026-12-17"
+      },
+      {
         "title": "Loves Me [Free] [Windows]",
         "reference": "https://charlies-closet.itch.io/loves-me",
         "status": "steam_unconfirmed",
@@ -1124,104 +1171,18 @@
         "status": "pending_scan"
       },
       {
-        "title": "Into the Tower Defense [Free] [Strategy] [Windows]",
-        "reference": "https://codyhayzett.itch.io/into-the-tower-defense",
-        "status": "pending_scan"
-      },
-      {
-        "title": "Marbling!!! [Free] [Platformer] [Windows]",
-        "reference": "https://cofeemakesstuff.itch.io/marbling",
-        "status": "steam_unconfirmed",
-        "steam_appids": [],
-        "mirror_hosts": [],
-        "checked": "2026-12-15"
-      },
-      {
-        "title": "CTIP Borderless Video Player [Free] [Other] [Windows]",
-        "reference": "https://coffeetown.itch.io/ctip-video-player",
-        "status": "pending_scan"
-      },
-      {
         "title": "Average Routine [Free] [Strategy] [Windows] [macOS] [Linux] [Android]",
         "reference": "https://colorlesswing-studio.itch.io/average-routine",
         "status": "pending_scan"
       },
       {
-        "title": "Five Nights At COOP [Free] [Action] [Windows]",
-        "reference": "https://comeonconman.itch.io/five-nights-at-coop",
+        "title": "Depois da Chuva: Memórias Enterradas [Free] [Other] [Windows]",
+        "reference": "https://davi-rp.itch.io/depois-da-chuva-memrias-enterradas",
         "status": "pending_scan"
       },
       {
-        "title": "MOUNT SARU [Free] [Adventure] [Windows] [Linux]",
-        "reference": "https://comicrime.itch.io/mount-saru",
-        "status": "pending_scan"
-      },
-      {
-        "title": "C-Dogs SDL [Free] [Shooter] [Windows] [macOS] [Linux]",
-        "reference": "https://congusbongus.itch.io/cdogs-sdl",
-        "status": "pending_scan"
-      },
-      {
-        "title": "Ruru's Love Capsule [Free] [Visual Novel] [Windows] [Android]",
-        "reference": "https://constellation-rblglo.itch.io/rurus-love-capsule",
-        "status": "pending_scan"
-      },
-      {
-        "title": "SeekerBot [Free] [Windows]",
-        "reference": "https://cookieyumyum.itch.io/seekerbot",
-        "status": "pending_scan"
-      },
-      {
-        "title": "for the homeland [Free] [Action] [Windows]",
-        "reference": "https://cool-guy1billion.itch.io/for-the-homeland",
-        "status": "steam_unconfirmed",
-        "steam_appids": [],
-        "mirror_hosts": [],
-        "checked": "2026-12-16"
-      },
-      {
-        "title": "Octagon Strike Lite [Free] [Windows] [macOS] [Linux]",
-        "reference": "https://cooolxmaster.itch.io/octagon-strike-lite",
-        "status": "pending_scan"
-      },
-      {
-        "title": "LampLighter [Free] [Windows]",
-        "reference": "https://corevik.itch.io/lamplighter",
-        "status": "pending_scan"
-      },
-      {
-        "title": "Dead Mall: Black Friday [Free] [Fighting] [Windows] [macOS] [Linux]",
-        "reference": "https://cosmicraycast.itch.io/deadmall-blackfriday",
-        "status": "pending_scan"
-      },
-      {
-        "title": "Athlefight [Free] [Fighting] [Windows]",
-        "reference": "https://cosminalex.itch.io/athlefight",
-        "status": "pending_scan"
-      },
-      {
-        "title": "SlendyTubbies 1 But With All 4 Teletubbies Chasing You (READ DESC) [Free] [Survival] [Windows]",
-        "reference": "https://cyanisdabestofficial.itch.io/slendytubbies-1-but-with-all-4-teletubbies-chasing-you",
-        "status": "pending_scan"
-      },
-      {
-        "title": "Geeenveil [A dark fantasy game] [Free] [Adventure] [Windows]",
-        "reference": "https://darkfantasyaddict.itch.io/geeenveil-a-dark-fantasy-game",
-        "status": "pending_scan"
-      },
-      {
-        "title": "Dino-o-sauro [Free] [Windows]",
-        "reference": "https://davidkawato.itch.io/dino-o-sauro",
-        "status": "pending_scan"
-      },
-      {
-        "title": "Vero's Quest [Free] [Visual Novel] [Windows] [macOS] [Linux]",
-        "reference": "https://dcgrant.itch.io/veros-quest",
-        "status": "pending_scan"
-      },
-      {
-        "title": "Rootbound: Deepbloom (Demo) [Free] [Platformer] [Windows]",
-        "reference": "https://dion-sinobi.itch.io/rootbound-deepbloom",
+        "title": "The Spike Cross [Free] [Visual Novel] [Windows]",
+        "reference": "https://demo12live.itch.io/the-spike-cross",
         "status": "pending_scan"
       },
       {
@@ -1233,18 +1194,18 @@
         "checked": "2026-12-16"
       },
       {
+        "title": "Prado Periódico [Free] [Educational] [Windows] [Linux]",
+        "reference": "https://eduardo-peribanez.itch.io/prado-periodico",
+        "status": "pending_scan"
+      },
+      {
         "title": "Curse of the Arrow [Free] [Platformer] [Windows] [macOS] [Linux]",
         "reference": "https://egordorichev.itch.io/curse-of-the-arrow",
         "status": "pending_scan"
       },
       {
-        "title": "Comet Pals! [Free] [Simulation] [Windows] [macOS] [Android]",
-        "reference": "https://eminbytes.itch.io/comet-pals",
-        "status": "pending_scan"
-      },
-      {
-        "title": "Era of Freedom Studio [Free] [Strategy] [Windows]",
-        "reference": "https://eraoffreedom.itch.io/era-of-freedom-studio",
+        "title": "Diver Down [Free] [Platformer] [Windows] [macOS] [Linux]",
+        "reference": "https://escada-games.itch.io/diver-down",
         "status": "pending_scan"
       },
       {
@@ -1258,13 +1219,13 @@
         "status": "pending_scan"
       },
       {
-        "title": "Purgolftory [Free] [Platformer] [Windows]",
-        "reference": "https://fergus-mcclementine.itch.io/purgolftory",
+        "title": "ToonTown: Human Toon Maker [Free] [Other] [Windows] [macOS] [Linux]",
+        "reference": "https://flameout56.itch.io/toontown-human-toon-maker",
         "status": "pending_scan"
       },
       {
-        "title": "SpellCraft [Free] [Adventure] [Windows]",
-        "reference": "https://gabbrov4965.itch.io/spellcraft",
+        "title": "Two Million Barnacles (Demo) [Free] [Simulation] [Windows]",
+        "reference": "https://flavioriper.itch.io/two-million-barnacles",
         "status": "pending_scan"
       },
       {
@@ -1276,46 +1237,21 @@
         "checked": "2026-12-16"
       },
       {
+        "title": "Pawstop Across the Galaxy [Free] [Platformer] [Windows]",
+        "reference": "https://gengame.itch.io/pawstop-across-the-galaxy",
+        "status": "pending_scan"
+      },
+      {
         "title": "Genomeia [Free] [Simulation] [Windows] [Linux] [Android]",
         "reference": "https://genomeia-project.itch.io/genomeia",
         "status": "retry",
         "checked": "2026-12-14"
       },
       {
-        "title": "Not a Creature was Stirring [Free] [Simulation] [Windows]",
-        "reference": "https://ghosthostgame.itch.io/not-a-creature-was-stirring",
-        "status": "steam_unconfirmed",
-        "steam_appids": [],
-        "mirror_hosts": [],
+        "title": "Saga of the Nine Realms [Free] [Strategy] [Windows]",
+        "reference": "https://gghf-studio.itch.io/saga-of-the-nine-realms",
+        "status": "retry",
         "checked": "2026-12-17"
-      },
-      {
-        "title": "Copy That [Free] [Adventure] [Windows]",
-        "reference": "https://gomorron.itch.io/copythat",
-        "status": "pending_scan"
-      },
-      {
-        "title": "KHET · Los nombres del sol [Free] [Simulation] [Windows]",
-        "reference": "https://grahlstudio.itch.io/khet-los-nombres-del-sol",
-        "status": "pending_scan"
-      },
-      {
-        "title": "Turno Cero [Free] [Simulation] [Windows]",
-        "reference": "https://grahlstudio.itch.io/turno-cero",
-        "status": "pending_scan"
-      },
-      {
-        "title": "Alcabala [Free] [Simulation] [Windows]",
-        "reference": "https://green-axis.itch.io/alcabala",
-        "status": "steam_unconfirmed",
-        "steam_appids": [],
-        "mirror_hosts": [],
-        "checked": "2026-12-17"
-      },
-      {
-        "title": "Delve: Steal it Back [Free] [Strategy] [Windows]",
-        "reference": "https://happydistractionsstudio.itch.io/delve-steal-it-back",
-        "status": "pending_scan"
       },
       {
         "title": "ROTA: Bend Gravity [Free] [Puzzle] [Windows] [macOS] [Linux] [Android]",
@@ -1329,8 +1265,22 @@
         "status": "pending_scan"
       },
       {
-        "title": "Iron Bastion 3D (Free Playable Demo) [Free] [Action] [Windows]",
-        "reference": "https://huanshaolong-del.itch.io/iron-bastion-3d",
+        "title": "Trust the Passenger [Free] [Strategy] [Windows] [Android]",
+        "reference": "https://harrry007.itch.io/trust-the-passenger",
+        "status": "steam_unconfirmed",
+        "steam_appids": [],
+        "mirror_hosts": [],
+        "checked": "2026-12-17"
+      },
+      {
+        "title": "Zombie Saga [Free] [Windows] [Android]",
+        "reference": "https://hassan-103993.itch.io/zombie-saga",
+        "status": "retry",
+        "checked": "2026-12-17"
+      },
+      {
+        "title": "Leaped [Free] [Platformer] [Windows]",
+        "reference": "https://hillaryakara.itch.io/leaped",
         "status": "pending_scan"
       },
       {
@@ -1340,6 +1290,11 @@
         "steam_appids": [],
         "mirror_hosts": [],
         "checked": "2026-12-14"
+      },
+      {
+        "title": "File Path Not Found! [Free] [Windows]",
+        "reference": "https://imgwatcher.itch.io/file-path-not-found",
+        "status": "pending_scan"
       },
       {
         "title": "DELTARUNE Desktop Pet [Free] [Other] [Windows] [Linux]",
@@ -1379,11 +1334,6 @@
         "status": "pending_scan"
       },
       {
-        "title": "La Corte de las Sombras [Free] [Strategy] [Windows]",
-        "reference": "https://kronobit.itch.io/la-corte-de-las-sombras",
-        "status": "pending_scan"
-      },
-      {
         "title": "Open Saber [Free] [Rhythm] [Windows] [Linux] [Android]",
         "reference": "https://leandrodreamer.itch.io/open-saber",
         "status": "steam_unconfirmed",
@@ -1397,34 +1347,8 @@
         "status": "pending_scan"
       },
       {
-        "title": "TheMadScientist [Free] [Platformer] [Windows]",
-        "reference": "https://lukage0.itch.io/themadscientist",
-        "status": "pending_scan"
-      },
-      {
-        "title": "Iron Bulwark: Zero Hour [Free] [Strategy] [Windows] [macOS] [Linux]",
-        "reference": "https://markeyev.itch.io/iron-bulwark-zero-hour",
-        "status": "pending_scan"
-      },
-      {
-        "title": "THE LAST STREAM [Free] [Windows]",
-        "reference": "https://memeocityreels.itch.io/the-last-stream",
-        "status": "pending_scan"
-      },
-      {
-        "title": "Forged Path [Free] [Platformer] [Windows]",
-        "reference": "https://mertcicek.itch.io/forged-path",
-        "status": "retry",
-        "checked": "2026-12-17"
-      },
-      {
-        "title": "The Silent Exit [Free] [Survival] [Windows]",
-        "reference": "https://muhammad-uzair-works.itch.io/the-silent-exit",
-        "status": "pending_scan"
-      },
-      {
-        "title": "Visitante De Lo Desconocido [Free] [Visual Novel] [Windows]",
-        "reference": "https://navarretej.itch.io/visitante-de-lo-desconocido",
+        "title": "snowed in [Free] [Other] [Windows]",
+        "reference": "https://masonandbroganandlewis.itch.io/snowedin",
         "status": "pending_scan"
       },
       {
@@ -1439,6 +1363,16 @@
         "status": "pending_scan"
       },
       {
+        "title": "Total Age Warfare [Free] [Action] [Windows] [Linux]",
+        "reference": "https://nuclear-tuna.itch.io/total-age-warfare",
+        "status": "pending_scan"
+      },
+      {
+        "title": "ROLL THE BALL [Free] [Platformer] [Windows]",
+        "reference": "https://ondutie.itch.io/roll-the-ball",
+        "status": "pending_scan"
+      },
+      {
         "title": "OpenHV [Free] [Strategy] [Windows] [macOS] [Linux]",
         "reference": "https://openhv.itch.io/openhv",
         "status": "pending_scan"
@@ -1450,12 +1384,22 @@
         "checked": "2026-12-17"
       },
       {
+        "title": "Neighbor Notes [Free] [Windows]",
+        "reference": "https://pixelgames-man.itch.io/neighbor-notes",
+        "status": "pending_scan"
+      },
+      {
         "title": "0 A.D: Empires Ascendant [Free] [Strategy] [Windows] [macOS] [Linux]",
         "reference": "https://play0ad.itch.io/0ad",
         "status": "steam_unconfirmed",
         "steam_appids": [],
         "mirror_hosts": [],
         "checked": "2026-12-02"
+      },
+      {
+        "title": "Reactor Siege [Free] [Shooter] [Windows]",
+        "reference": "https://rafael-gavin-wiriano.itch.io/reactorsiege",
+        "status": "pending_scan"
       },
       {
         "title": "RetroArch [Free] [Other] [Windows] [Linux]",
@@ -1479,14 +1423,76 @@
         "status": "pending_scan"
       },
       {
+        "title": "FileFinder [Free] [Puzzle] [Windows]",
+        "reference": "https://snow3d.itch.io/filefinder",
+        "status": "pending_scan"
+      },
+      {
+        "title": "Spider man 1 [Free] [Windows] [Linux]",
+        "reference": "https://spyder-navyashu.itch.io/spider-man-1",
+        "status": "pending_scan"
+      },
+      {
+        "title": "ONE CHUTE SHORT [Free] [Action] [Windows]",
+        "reference": "https://squareheadlore.itch.io/one-chute-short",
+        "status": "pending_scan"
+      },
+      {
+        "title": "Merge A Gaming PC [Free] [Puzzle] [Windows] [macOS] [Linux] [Android]",
+        "reference": "https://suleyaz.itch.io/merge-old-pc-to-make-a-gaming-pc",
+        "status": "retry",
+        "checked": "2026-12-17"
+      },
+      {
         "title": "SuperTuxKart [Free] [Racing] [Windows] [macOS] [Linux] [Android]",
         "reference": "https://supertuxkart.itch.io/supertuxkart",
         "status": "retry",
         "checked": "2026-12-17"
       },
       {
+        "title": "Tower of Power TD [Free] [Strategy] [Windows] [Linux] [Android]",
+        "reference": "https://syntaxerrorinteractive.itch.io/tower-of-power-td",
+        "status": "steam_unconfirmed",
+        "steam_appids": [],
+        "mirror_hosts": [],
+        "checked": "2026-12-17"
+      },
+      {
+        "title": "DUST [Free] [Other] [Windows] [macOS] [Linux]",
+        "reference": "https://team915.itch.io/dust",
+        "status": "pending_scan"
+      },
+      {
         "title": "Dr. Mario Mania [Free] [Puzzle] [Windows] [macOS] [Linux] [Android]",
         "reference": "https://toadfangames.itch.io/dr-mario-mania",
+        "status": "pending_scan"
+      },
+      {
+        "title": "PROTO X [Free] [Action] [Windows]",
+        "reference": "https://tommedina.itch.io/proto-x",
+        "status": "pending_scan"
+      },
+      {
+        "title": "SANCTUARY NO.13 [Free] [Adventure] [Windows] [macOS]",
+        "reference": "https://tuan-kiet-nguyen.itch.io/sanctuary-no13",
+        "status": "pending_scan"
+      },
+      {
+        "title": "Gece Yolu [Free] [Other] [Windows]",
+        "reference": "https://tymerp.itch.io/gece-yolu",
+        "status": "pending_scan"
+      },
+      {
+        "title": "Neon Rush [Free] [Racing] [Windows] [Linux] [Android]",
+        "reference": "https://voltino84.itch.io/neon-rush",
+        "status": "steam_unconfirmed",
+        "steam_appids": [],
+        "mirror_hosts": [],
+        "checked": "2026-12-17"
+      },
+      {
+        "title": "M0002 [Free] [Windows]",
+        "reference": "https://vortexbound.itch.io/m0002",
         "status": "pending_scan"
       },
       {
@@ -1498,11 +1504,6 @@
         ],
         "mirror_hosts": [],
         "checked": "2026-12-02"
-      },
-      {
-        "title": "YKnytt [Free] [Platformer] [Windows] [macOS] [Linux] [Android]",
-        "reference": "https://youkaicountry.itch.io/yknytt",
-        "status": "pending_scan"
       }
     ]
   }
