@@ -961,7 +961,10 @@
       {
         "title": "Shadows Behind The Throne 2 [Free] [Strategy] [Windows]",
         "reference": "https://bobbytwohands.itch.io/shadows-behind-the-throne-2",
-        "status": "pending_scan"
+        "status": "steam_unconfirmed",
+        "steam_appids": [],
+        "mirror_hosts": [],
+        "checked": "2026-12-18"
       },
       {
         "title": "The Last Lily [Free] [Role Playing] [Windows]",
@@ -1202,7 +1205,10 @@
       {
         "title": "Pigeon Ascent [Free] [Role Playing] [Windows] [Linux]",
         "reference": "https://escada-games.itch.io/pigeon-ascent",
-        "status": "pending_scan"
+        "status": "steam_unconfirmed",
+        "steam_appids": [],
+        "mirror_hosts": [],
+        "checked": "2026-12-18"
       },
       {
         "title": "Embermoor [Free] [Role Playing] [Windows] [Linux]",
@@ -1278,7 +1284,10 @@
       {
         "title": "Libre TrainSim - Free Train Simulator for everyone [Free] [Simulation] [Windows] [macOS] [Linux] [Android]",
         "reference": "https://jean28518.itch.io/libre-train-sim",
-        "status": "pending_scan"
+        "status": "steam_unconfirmed",
+        "steam_appids": [],
+        "mirror_hosts": [],
+        "checked": "2026-12-18"
       },
       {
         "title": "Bukvrak [Free] [Simulation] [Windows]",
@@ -1288,12 +1297,18 @@
       {
         "title": "Catburglar [Free] [Platformer] [Windows] [macOS] [Linux]",
         "reference": "https://johngabrieluk.itch.io/catburglar",
-        "status": "pending_scan"
+        "status": "steam_unconfirmed",
+        "steam_appids": [],
+        "mirror_hosts": [],
+        "checked": "2026-12-18"
       },
       {
         "title": "Bugdom [Free] [Adventure] [Windows] [macOS] [Linux]",
         "reference": "https://jorio.itch.io/bugdom",
-        "status": "pending_scan"
+        "status": "steam_unconfirmed",
+        "steam_appids": [],
+        "mirror_hosts": [],
+        "checked": "2026-12-18"
       },
       {
         "title": "Cro-Mag Rally [Free] [Racing] [Windows] [macOS] [Linux]",
@@ -1303,7 +1318,10 @@
       {
         "title": "Nanosaur [Free] [Action] [Windows] [macOS] [Linux]",
         "reference": "https://jorio.itch.io/nanosaur",
-        "status": "pending_scan"
+        "status": "steam_unconfirmed",
+        "steam_appids": [],
+        "mirror_hosts": [],
+        "checked": "2026-12-18"
       },
       {
         "title": "CaoSpace [Free] [Adventure] [Windows]",
@@ -1349,7 +1367,12 @@
       {
         "title": "UniMaker [Free] [Platformer] [Windows]",
         "reference": "https://ninstars.itch.io/unimaker",
-        "status": "pending_scan"
+        "status": "steam_unconfirmed",
+        "steam_appids": [],
+        "mirror_hosts": [
+          "archive.org"
+        ],
+        "checked": "2026-12-18"
       },
       {
         "title": "Deadays [Free] [Shooter] [Windows] [Linux]",
@@ -1463,7 +1486,8 @@
       {
         "title": "Dr. Mario Mania [Free] [Puzzle] [Windows] [macOS] [Linux] [Android]",
         "reference": "https://toadfangames.itch.io/dr-mario-mania",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-18"
       },
       {
         "title": "Softlock [Free] [Adventure] [Windows] [macOS]",
