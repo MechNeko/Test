@@ -156,7 +156,8 @@
       {
         "title": "Grimdescent [Free] [Role Playing] [Windows] [macOS] [Linux] [Android]",
         "reference": "https://0xgoth.itch.io/grimdescent",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-20"
       },
       {
         "title": "Honeytilt [Free] [Puzzle] [Windows] [macOS]",
@@ -167,17 +168,22 @@
       {
         "title": "Clockwork Courier [Free] [Windows] [macOS] [Linux] [Android]",
         "reference": "https://1247387564.itch.io/clockwork-courier",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-20"
       },
       {
         "title": "Emberwood Survivors [Free] [Windows] [macOS] [Linux] [Android]",
         "reference": "https://1247387564.itch.io/emberwood-survivors",
-        "status": "pending_scan"
+        "status": "steam_unconfirmed",
+        "steam_appids": [],
+        "mirror_hosts": [],
+        "checked": "2026-12-20"
       },
       {
         "title": "Little Island Market [Free] [Windows] [macOS] [Linux] [Android]",
         "reference": "https://1247387564.itch.io/little-island-market",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-20"
       },
       {
         "title": "Moth & Moon [Free] [Windows] [macOS] [Linux] [Android]",
@@ -264,12 +270,14 @@
       {
         "title": "Kittymas [Free] [Action] [Windows]",
         "reference": "https://8bitllama.itch.io/kittymas",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-20"
       },
       {
         "title": "Catch Game [Free] [Windows]",
         "reference": "https://999sweaterstripes.itch.io/catch-game",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-20"
       },
       {
         "title": "WanderDesk [Free] [Simulation] [Windows] [macOS]",
@@ -292,7 +300,8 @@
       {
         "title": "Apex Rival [Free] [Racing] [Windows]",
         "reference": "https://aaronexland.itch.io/apex-rival",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-20"
       },
       {
         "title": "15 Seconds [Free] [Shooter] [Windows]",
@@ -305,7 +314,8 @@
       {
         "title": "Anti Shifted Oblivion (Official SB3) [Free] [Windows] [macOS] [Linux] [Android]",
         "reference": "https://ab-realm-productions.itch.io/anti-shifted-oblivion-official-sb3",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-20"
       },
       {
         "title": "SpaceShooter [Free] [Action] [Windows]",
@@ -705,7 +715,7 @@
         "status": "pending_scan"
       },
       {
-        "title": "Mindustry [Free] [Strategy] [Windows] [macOS] [Linux] [Android]",
+        "title": "Mindustry",
         "reference": "https://anuke.itch.io/mindustry",
         "status": "no_compatible_mirror",
         "steam_appids": [
@@ -1433,7 +1443,7 @@
         "status": "pending_scan"
       },
       {
-        "title": "0 A.D: Empires Ascendant [Free] [Strategy] [Windows] [macOS] [Linux]",
+        "title": "0 A.D.: Empires Ascendant",
         "reference": "https://play0ad.itch.io/0ad",
         "status": "steam_unconfirmed",
         "steam_appids": [],
@@ -1501,7 +1511,7 @@
         "status": "pending_scan"
       },
       {
-        "title": "Battle for Wesnoth [Free] [Strategy] [Windows] [macOS]",
+        "title": "Battle for Wesnoth",
         "reference": "https://wesnoth.itch.io/battle-for-wesnoth",
         "status": "no_compatible_mirror",
         "steam_appids": [
