@@ -513,7 +513,8 @@
       {
         "title": "Taisei Project [Free] [Shooter] [Windows] [macOS] [Linux]",
         "reference": "https://akaricchi.itch.io/taisei",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-20"
       },
       {
         "title": "AKEs LAPTOP BUILDER 3D Beta [Free] [Simulation] [Windows]",
@@ -1139,7 +1140,12 @@
       {
         "title": "Average Routine [Free] [Strategy] [Windows] [macOS] [Linux] [Android]",
         "reference": "https://colorlesswing-studio.itch.io/average-routine",
-        "status": "pending_scan"
+        "status": "no_compatible_mirror",
+        "steam_appids": [
+          4007150
+        ],
+        "mirror_hosts": [],
+        "checked": "2026-12-20"
       },
       {
         "title": "Little Dark Blizzard [Free] [Role Playing] [Windows]",
@@ -1180,7 +1186,10 @@
       {
         "title": "Diver Down [Free] [Platformer] [Windows] [macOS] [Linux]",
         "reference": "https://escada-games.itch.io/diver-down",
-        "status": "pending_scan"
+        "status": "steam_unconfirmed",
+        "steam_appids": [],
+        "mirror_hosts": [],
+        "checked": "2026-12-20"
       },
       {
         "title": "Pigeon Ascent [Free] [Role Playing] [Windows] [Linux]",
@@ -1238,7 +1247,12 @@
       {
         "title": "Tiny Crate [Free] [Platformer] [Windows] [macOS] [Linux] [Android]",
         "reference": "https://harmonymonroe.itch.io/tinycrate",
-        "status": "pending_scan"
+        "status": "no_compatible_mirror",
+        "steam_appids": [
+          3733440
+        ],
+        "mirror_hosts": [],
+        "checked": "2026-12-20"
       },
       {
         "title": "Sinister Pathway (PROOF OF CONCEPT) [Free] [Visual Novel] [Windows] [macOS] [Linux]",
@@ -1289,12 +1303,14 @@
       {
         "title": "Cro-Mag Rally [Free] [Racing] [Windows] [macOS] [Linux]",
         "reference": "https://jorio.itch.io/cromagrally",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-20"
       },
       {
         "title": "Nanosaur [Free] [Action] [Windows] [macOS] [Linux]",
         "reference": "https://jorio.itch.io/nanosaur",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-20"
       },
       {
         "title": "TFM Taggers [Free] [Windows] [macOS] [Linux] [Android]",
@@ -1351,7 +1367,12 @@
       {
         "title": "UniMaker [Free] [Platformer] [Windows]",
         "reference": "https://ninstars.itch.io/unimaker",
-        "status": "pending_scan"
+        "status": "steam_unconfirmed",
+        "steam_appids": [],
+        "mirror_hosts": [
+          "archive.org"
+        ],
+        "checked": "2026-12-20"
       },
       {
         "title": "Time park 1 Welcome to park [Free] [Windows]",
@@ -1366,7 +1387,10 @@
       {
         "title": "OpenHV [Free] [Strategy] [Windows] [macOS] [Linux]",
         "reference": "https://openhv.itch.io/openhv",
-        "status": "pending_scan"
+        "status": "steam_unconfirmed",
+        "steam_appids": [],
+        "mirror_hosts": [],
+        "checked": "2026-12-20"
       },
       {
         "title": "OpenRA [Free] [Strategy] [Windows] [macOS] [Linux]",
