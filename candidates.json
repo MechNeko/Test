@@ -1179,7 +1179,10 @@
       {
         "title": "Curse of the Arrow [Free] [Platformer] [Windows] [macOS] [Linux]",
         "reference": "https://egordorichev.itch.io/curse-of-the-arrow",
-        "status": "pending_scan"
+        "status": "steam_unconfirmed",
+        "steam_appids": [],
+        "mirror_hosts": [],
+        "checked": "2026-12-20"
       },
       {
         "title": "Diver Down [Free] [Platformer] [Windows] [macOS] [Linux]",
@@ -1193,6 +1196,11 @@
         "steam_appids": [],
         "mirror_hosts": [],
         "checked": "2026-12-18"
+      },
+      {
+        "title": "Starcatcher [Free] [Platformer] [Windows] [Linux]",
+        "reference": "https://escada-games.itch.io/starcatcher",
+        "status": "pending_scan"
       },
       {
         "title": "THE GRANDFATHER [Free] [Adventure] [Windows] [Android]",
@@ -1226,6 +1234,11 @@
         "reference": "https://harmonymonroe.itch.io/rota",
         "status": "retry",
         "checked": "2026-12-16"
+      },
+      {
+        "title": "Tiny Crate [Free] [Platformer] [Windows] [macOS] [Linux] [Android]",
+        "reference": "https://harmonymonroe.itch.io/tinycrate",
+        "status": "pending_scan"
       },
       {
         "title": "Spatial Horror [Free] [Windows] [macOS]",
@@ -1288,7 +1301,8 @@
       {
         "title": "Open Saber [Free] [Rhythm] [Windows] [Linux] [Android]",
         "reference": "https://leandrodreamer.itch.io/open-saber",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-20"
       },
       {
         "title": "Gopher64 [Free] [Windows] [macOS] [Linux] [Android]",
@@ -1331,7 +1345,10 @@
       {
         "title": "Friday Night Funkin' [Free] [Rhythm] [Windows] [macOS] [Linux]",
         "reference": "https://ninja-muffin24.itch.io/funkin",
-        "status": "pending_scan"
+        "status": "steam_unconfirmed",
+        "steam_appids": [],
+        "mirror_hosts": [],
+        "checked": "2026-12-20"
       },
       {
         "title": "UniMaker [Free] [Platformer] [Windows]",
@@ -1346,7 +1363,8 @@
       {
         "title": "OpenRA [Free] [Strategy] [Windows] [macOS] [Linux]",
         "reference": "https://openra.itch.io/openra",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-20"
       },
       {
         "title": "La casa de la abuela [Free] [Survival] [Windows]",
@@ -1367,7 +1385,12 @@
       {
         "title": "RetroArch [Free] [Other] [Windows] [Linux]",
         "reference": "https://retroarchofficial.itch.io/retroarch",
-        "status": "pending_scan"
+        "status": "no_compatible_mirror",
+        "steam_appids": [
+          1118310
+        ],
+        "mirror_hosts": [],
+        "checked": "2026-12-20"
       },
       {
         "title": "Zero Floor [Free] [Visual Novel] [Windows]",
@@ -1385,7 +1408,10 @@
       {
         "title": "ClanGen [Free] [Other] [Windows] [macOS] [Linux]",
         "reference": "https://sablesteel.itch.io/clan-gen-fan-edit",
-        "status": "pending_scan"
+        "status": "steam_unconfirmed",
+        "steam_appids": [],
+        "mirror_hosts": [],
+        "checked": "2026-12-20"
       },
       {
         "title": "OpenArena [Free] [Shooter] [Windows] [macOS] [Linux]",
@@ -1410,12 +1436,14 @@
       {
         "title": "SuperTuxKart [Free] [Racing] [Windows] [macOS] [Linux] [Android]",
         "reference": "https://supertuxkart.itch.io/supertuxkart",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-20"
       },
       {
         "title": "Dr. Mario Mania [Free] [Puzzle] [Windows] [macOS] [Linux] [Android]",
         "reference": "https://toadfangames.itch.io/dr-mario-mania",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-20"
       },
       {
         "title": "Too Lazy to Farm (Demo) [Free] [Simulation] [Windows]",
@@ -1466,17 +1494,6 @@
       {
         "title": "Error 404: Skill Not Found [Free] [Action] [Windows] [Android]",
         "reference": "https://yn-dev.itch.io/error-404-skill-not-found",
-        "status": "pending_scan"
-      },
-      {
-        "title": "Mud & Wire [Free] [Strategy] [Windows] [Android]",
-        "reference": "https://yurypixel.itch.io/mud-wire",
-        "status": "retry",
-        "checked": "2026-12-19"
-      },
-      {
-        "title": "Iron Curtain Protocol [Free] [Strategy] [Windows] [macOS] [Linux]",
-        "reference": "https://zjs81.itch.io/iron-curtain-protocol",
         "status": "pending_scan"
       }
     ]
