@@ -567,7 +567,8 @@
       {
         "title": "Open Surge: retro game engine [Free] [Platformer] [Windows] [Linux] [Android]",
         "reference": "https://alemart.itch.io/opensurge",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-21"
       },
       {
         "title": "Immune Efficiency [Free] [Shooter] [Windows] [macOS]",
@@ -715,7 +716,7 @@
         "status": "pending_scan"
       },
       {
-        "title": "Mindustry",
+        "title": "Mindustry [Free] [Strategy] [Windows] [macOS] [Linux] [Android]",
         "reference": "https://anuke.itch.io/mindustry",
         "status": "no_compatible_mirror",
         "steam_appids": [
@@ -1151,7 +1152,12 @@
       {
         "title": "DOGWALK [Free] [Other] [Windows] [macOS] [Linux]",
         "reference": "https://blenderstudio.itch.io/dogwalk",
-        "status": "pending_scan"
+        "status": "no_compatible_mirror",
+        "steam_appids": [
+          3775050
+        ],
+        "mirror_hosts": [],
+        "checked": "2026-12-21"
       },
       {
         "title": "Shadows Behind The Throne 2 [Free] [Strategy] [Windows]",
@@ -1232,7 +1238,10 @@
       {
         "title": "Starcatcher [Free] [Platformer] [Windows] [Linux]",
         "reference": "https://escada-games.itch.io/starcatcher",
-        "status": "pending_scan"
+        "status": "steam_unconfirmed",
+        "steam_appids": [],
+        "mirror_hosts": [],
+        "checked": "2026-12-21"
       },
       {
         "title": "House on the Hill [Free] [Puzzle] [Windows] [Linux]",
@@ -1327,9 +1336,18 @@
         "checked": "2026-12-18"
       },
       {
+        "title": "Fire & Fondness 2 [Free] [Puzzle] [Windows] [macOS] [Linux]",
+        "reference": "https://johngabrieluk.itch.io/fire-and-fondness-2",
+        "status": "retry",
+        "checked": "2026-12-21"
+      },
+      {
         "title": "Bugdom [Free] [Adventure] [Windows] [macOS] [Linux]",
         "reference": "https://jorio.itch.io/bugdom",
-        "status": "pending_scan"
+        "status": "steam_unconfirmed",
+        "steam_appids": [],
+        "mirror_hosts": [],
+        "checked": "2026-12-21"
       },
       {
         "title": "Cro-Mag Rally [Free] [Racing] [Windows] [macOS] [Linux]",
@@ -1378,12 +1396,16 @@
       {
         "title": "Gopher64 [Free] [Windows] [macOS] [Linux] [Android]",
         "reference": "https://loganmc10.itch.io/gopher64",
-        "status": "pending_scan"
+        "status": "steam_unconfirmed",
+        "steam_appids": [],
+        "mirror_hosts": [],
+        "checked": "2026-12-21"
       },
       {
         "title": "Our Personal Space [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
         "reference": "https://metasepia.itch.io/our-personal-space",
-        "status": "pending_scan"
+        "status": "retry",
+        "checked": "2026-12-21"
       },
       {
         "title": "sphere-audio-visualizer [Free] [Other] [Windows] [macOS] [Linux]",
@@ -1443,7 +1465,7 @@
         "status": "pending_scan"
       },
       {
-        "title": "0 A.D.: Empires Ascendant",
+        "title": "0 A.D: Empires Ascendant [Free] [Strategy] [Windows] [macOS] [Linux]",
         "reference": "https://play0ad.itch.io/0ad",
         "status": "steam_unconfirmed",
         "steam_appids": [],
@@ -1500,6 +1522,14 @@
         "checked": "2026-12-20"
       },
       {
+        "title": "Titan Tactics [Free] [Strategy] [Windows] [macOS] [Linux]",
+        "reference": "https://team-potato.itch.io/titan-tactics",
+        "status": "steam_unconfirmed",
+        "steam_appids": [],
+        "mirror_hosts": [],
+        "checked": "2026-12-21"
+      },
+      {
         "title": "Dr. Mario Mania [Free] [Puzzle] [Windows] [macOS] [Linux] [Android]",
         "reference": "https://toadfangames.itch.io/dr-mario-mania",
         "status": "retry",
@@ -1511,7 +1541,7 @@
         "status": "pending_scan"
       },
       {
-        "title": "Battle for Wesnoth",
+        "title": "Battle for Wesnoth [Free] [Strategy] [Windows] [macOS]",
         "reference": "https://wesnoth.itch.io/battle-for-wesnoth",
         "status": "no_compatible_mirror",
         "steam_appids": [
@@ -1519,19 +1549,6 @@
         ],
         "mirror_hosts": [],
         "checked": "2026-12-02"
-      },
-      {
-        "title": "zombies fight [Free] [Action] [Windows] [macOS] [Linux]",
-        "reference": "https://y0o0o.itch.io/zombies-fight",
-        "status": "pending_scan"
-      },
-      {
-        "title": "Spark Of Night [Free] [Action] [Windows]",
-        "reference": "https://zig-andrew012.itch.io/spark-of-night",
-        "status": "steam_unconfirmed",
-        "steam_appids": [],
-        "mirror_hosts": [],
-        "checked": "2026-12-20"
       }
     ]
   }
